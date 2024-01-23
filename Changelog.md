@@ -1,1 +1,99 @@
-Test
+### v.1.3.1 (Latest)
+
+#### Improvements
+
+- Search functionality now supports searching by tab group and window titles
+- Bug fixes and stability improvements
+
+### v.1.2.7
+
+#### Improvements
+
+- Timestamp shown in tab group cards now reflects the time of update
+- Dependent packages updated to latest versions
+
+### v.1.2.6
+
+#### Improvements
+
+- Newly created chrome tab now opens right next to the current tab
+- Bug fixes and stability improvements (Sessions saved using multi-monitor setup now restorable)
+
+### v.1.2.5
+
+#### Improvements
+
+- Improved iconography
+- Updated translations
+- Bug fixes and stability improvements
+
+### v.1.2.2
+
+#### New Features
+
+- Added "Optimize Memory Usage While Restoring" toggle in Data Management settings to enable memory-optimized restore mode
+
+#### Improvements
+
+- Various bug fixes and stability improvements
+- Updated translations
+
+### v.1.2.0
+
+#### New Features
+
+- Mac Shortcut Support: Integrated Mac shortcut keys for enhanced undo/redo functionality
+
+#### Improvements
+
+- Various bug fixes and optimizations
+
+### v.1.1.8
+
+#### New Features
+
+- Translation Support: The application now supports multiple languages including English, German, Chinese, Japanese, French, Portuguese, Russian, Spanish, Italian, and Hindi
+
+#### Improvements
+
+- Various bug fixes and optimizations
+
+### v.1.1.6
+
+#### Improvements
+
+- Various bug fixes and optimizations
+
+### v.1.1.5
+
+#### New Features
+
+- Window Management: The application now recalls window positions and sizes for a seamless restoration experience
+- Tab Groups: Easily add the current window to an existing tab group
+- Renaming: Capability to rename tab groups and window groups
+- Themes: Expanded selection of customizable themes for enhanced user experience
+
+#### Improvements
+
+- Various bug fixes and optimizations
+
+### v.1.1.2
+
+#### Enhancements
+
+- Settings UI: Overhauled settings categories for improved navigation
+- User Experience: Multiple tweaks and adjustments for an enriched user experience
+
+#### Improvements
+
+- Addressed multiple bugs for better stability
+
+### v.1.0.9
+
+#### New Features
+
+- Privacy Boost: Tab Keeper now utilizes the browser's inbuilt sync feature for enhanced privacy, thus eliminating the need for a separate user login or email
+
+#### Improvements
+
+- Syncing: Improved handling of sync collisions, ensuring smoother operation across multiple devices
