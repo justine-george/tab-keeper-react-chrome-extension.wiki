@@ -1,5 +1,5 @@
 Welcome to the wiki!
 
-[Blog Posts](https://github.com/justine-george/tab-keeper-react-chrome-extension/wiki/Blog-Posts)
+- [Blog Posts](https://github.com/justine-george/tab-keeper-react-chrome-extension/wiki/Blog-Posts)
 
-[Changelog](https://github.com/justine-george/tab-keeper-react-chrome-extension/wiki/Changelog)
+- [Changelog](https://github.com/justine-george/tab-keeper-react-chrome-extension/wiki/Changelog)
