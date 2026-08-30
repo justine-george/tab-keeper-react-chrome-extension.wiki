@@ -1,4 +1,11 @@
-### v.1.3.1 (Latest)
+### v.1.3.2 (Latest)
+
+#### Improvements
+
+- Cloud sync is now reliable for large sessions. Tab icons are resolved on demand instead of being stored with each saved session, cutting stored data roughly 4x and keeping sessions within the cloud document size limit
+- A failed sync is now reflected in the toolbar sync icon, rather than the extension reporting success
+
+### v.1.3.1
 
 #### Improvements
 
