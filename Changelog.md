@@ -1,4 +1,10 @@
-### v.1.6.0 (Latest)
+### v.1.6.1 (Latest)
+
+#### Fixes
+
+- Search now finds Chrome tab groups by name, and narrows the session to that group's tabs
+
+### v.1.6.0
 
 #### Features
 
