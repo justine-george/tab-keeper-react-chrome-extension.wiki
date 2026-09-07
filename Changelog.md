@@ -1,4 +1,19 @@
-### v.1.6.1 (Latest)
+### v.1.7.0 (Latest)
+
+#### Features
+
+- Rename a saved Chrome tab group, and clear its name again, without opening the session
+- Change a saved tab group's color from the colored bar beside it
+- Click a saved tab group to open its tabs next to the current one, re-formed in Chrome as the group you saved
+- Add the current tab to a saved tab group, ungroup it, or delete the group and its tabs
+
+#### Fixes
+
+- Renaming a session now has a visible tick to finish with, like renaming a window already did
+- The window rename box now shows its tick without hovering, and runs to the edge of its row
+- Settings sections now have even space on both sides instead of sitting off-center
+
+### v.1.6.1
 
 #### Fixes
 
