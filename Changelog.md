@@ -1,4 +1,24 @@
-### v.1.7.0 (Latest)
+### v.1.8.0 (Latest)
+
+#### Features
+
+- Drag a tab to a new place in its window, into a Chrome tab group, or out of one
+- Drag a whole tab group by its title row to a new place in its window
+- Drag a tab or a whole tab group from one saved window into another
+- Drag saved windows into a new order inside a session, and sessions into your own order in the list
+- Sort the session list by date modified, date saved, name or tab count, with the active order ticked
+
+#### Fixes
+
+- Deleting a tab from a session no longer changes that session's creation date or moves it to the top of the list
+- The rating prompt now waits until the extension has done something for you, instead of asking a day after you install it
+- The extension now calls itself the same name in every language, and shares to X with the current mark
+
+#### Improvements
+
+- Each session now says whether its date is when it was last edited or when it was first saved
+
+### v.1.7.0
 
 #### Features
 
