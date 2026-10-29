@@ -1,4 +1,14 @@
-### v.2.0.0 (Latest)
+### v.2.0.1 (Latest)
+
+#### Fixes
+
+- After a drop, the rows that made room stay put instead of jumping, whether you drop open tabs into a saved session or a saved tab or group into Currently open
+- A saved tab or group dropped into Currently open shows its saved title while its page loads, instead of a blank row or its address
+- A window opened by a drop into Currently open comes to the front, opens maximized if it was saved that way, and scrolls into view in the list
+- While you drag a saved window over a long Currently open list, the New window box stays in view at the bottom of the list
+- With no other tabs open, Currently open still takes a saved tab, group or window dropped on it, and opens it in a new window
+
+### v.2.0.0
 
 #### Features
 
