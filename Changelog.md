@@ -1,4 +1,32 @@
-### v.2.0.1 (Latest)
+### v.2.1.0 (Latest)
+
+#### Features
+
+- Replace a saved window with the window you're in, from its menu. It keeps its name and place, and the rest of the session stays as it was
+- Remove duplicate tabs from the windows you have open, from a window's menu or Currently open's right-click menu. Reopen brings them back
+- After an update, What's new lists the main changes once, with a shortcut to any setting that changed
+- The Save as PDF preview has a slim header with a way back to Tab Keeper, which asks first if your edits would be lost
+
+#### Fixes
+
+- In Save as PDF's Edit, rows follow the Comfortable layout instead of always drawing Compact's lines
+- On a narrow window, Edit and Done in the Save as PDF preview no longer move the sheet
+- Chrome's own Print… on the Save as PDF preview prints the file over as many pages as it needs, instead of one cut-off page with the toolbar
+- A selected session's Open, Switch and Replace buttons no longer overlap in languages with longer words or at a larger font size
+- A tab dragged out of Currently open and brought back over its left edge, by the resize grip, is moved back instead of copied
+- On the tour, a save of your own after Use an example counts as the tour's, and the sample makes way for it
+- A rating card already on screen steps aside for a tour or setup started over it, and comes back after
+- The tour skips the pin step when this tab is already pinned and pinning in new windows is on
+
+#### Improvements
+
+- Copy links pastes one link per line. The old layout with headings is in Settings › Sessions
+- The saved session and Currently open can be resized from a 1100px window, and the Currently open drawer is wider
+- Short help lines under Auto sync, Backup, Cloud data and Save tab groups, and a clearer Delete cloud data dialog
+- Until your first save, the save button's ring keeps pulsing, and the first save pops floppy disks
+- Setup and the popup tour end on a last card: your session is saved, and Open brings it back
+
+### v.2.0.1
 
 #### Fixes
 
