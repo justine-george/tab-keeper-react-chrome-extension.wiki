@@ -1,4 +1,32 @@
-### v.2.1.0 (Latest)
+### v.2.2.0 (Latest)
+
+#### Features
+
+- Open saved windows in the window you're in instead of a new one, with Open saved windows in Settings › Sessions, or by dropping a saved window onto an open one. The ⋮ menus offer whichever way the setting didn't pick
+- Skip duplicate tabs, in Settings › Sessions: adding or moving tabs into a saved session leaves out pages it already has, and a new session keeps one copy of each
+- Skip tabs already open, in Settings › Sessions: opening or dropping saved tabs into an open window leaves out pages it already has
+- Clicking a saved tab that's already open switches to it. Middle-click or Ctrl-click (⌘-click on a Mac) opens a copy in the background. The row's name says Switch to tab or Open in new tab to match
+- A saved group's Open goes to the group when it's already open, and says Go to group
+
+#### Improvements
+
+- A softer look: corners round by role across the app, and so do the logo, Chrome's toolbar icons, the theme tiles, the default-view drawings and the switches. Scrollbars stop short of rounded corners
+- Add current window dims when only Tab Keeper is in the window, and a dimmed Back says why
+- A session's row shows its new name while you type it in the header
+- Clicking a saved session row slides it in when the saved session is folded away
+- Links in the Save as PDF preview open nothing and say they open from the saved PDF. The Save as PDF… pointer stays until your second press
+- The tour rings the search row and the selected session, and a press on its dim says everything else works after the tour
+- Incognito windows are tagged Incognito in Currently open
+
+#### Fixes
+
+- A drop scrolled into the end of the list no longer jumps
+- A group's tint stops at its last tab when a group above it is removed
+- Dragging a group's only tab out lands where the rows below are drawn, instead of joining the group above
+- Holding a saved window near Currently open's edge scrolls the list
+- The Japanese session menu fits its pane
+
+### v.2.1.0
 
 #### Features
 
