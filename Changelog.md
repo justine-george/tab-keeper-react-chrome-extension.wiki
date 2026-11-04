@@ -1,4 +1,10 @@
-### v.2.2.0 (Latest)
+### v.2.2.1 (Latest)
+
+#### Improvements
+
+- Dialogs look more consistent: titles share one style, and their icons line up with the text
+
+### v.2.2.0
 
 #### Features
 
