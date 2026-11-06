@@ -1,4 +1,36 @@
-### v.2.2.1 (Latest)
+### v.2.3.0 (Latest)
+
+#### Features
+
+- Choose Tab Keeper's toolbar icon, in Settings › Display: Color, or Monochrome, which follows Chrome's light or dark mode
+- Change a group's color from its menu: right-click its title or open its ⋮ menu, on saved groups and in Currently open
+- Open saved tabs and groups in a new window, from their right-click menu
+- Copy links from open windows, in the save row's ⋮ menu. It follows the Copy links setting
+
+#### Improvements
+
+- Saved search starts at the top of the list, so the first match is in view. Clearing it puts you back where you were
+- Dialogs scroll inside a short window instead of running off it
+- Tooltips and screen-reader names use each language's own punctuation
+- A save field's hint that's too long for its field ends in an ellipsis
+- In the popup, Settings content starts under the title, and the Sync status icon lines up with its label
+- A group title's keyboard ring sits outside its text
+- English text uses American spelling
+
+#### Fixes
+
+- A tab suspended by another extension while it waited to load comes back with its real page when you go to it
+- The resize grips keep the width you chose, follow only the first touch, and stop on a lost pointer release. Ctrl+press on a Mac no longer starts a resize
+- A dragged item handed back to the session list lights its row straight away
+- Switching sessions from the keyboard mid-drag ends the drag, and with it the grabbing cursor
+- Undoing a sort puts a Tab Keeper page back in its slot, in a window or inside a group
+- Keyboard focus stays on the page's controls when the Currently open panel closes or goes away without a button press
+- Renaming a session or an open group out of the search match keeps keyboard focus
+- Esc closes Currently open's window menu even if its Sort item goes while the menu is open
+- Row actions hide after a rename once the pointer has moved away
+- An open cloud question closes when another page answers it
+
+### v.2.2.1
 
 #### Improvements
 
