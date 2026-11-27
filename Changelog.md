@@ -1,4 +1,31 @@
-### v.2.5.0 (Latest)
+### v.2.6.0 (Latest)
+
+#### Features
+
+- Rows, menus and dialogs move into place. Added, saved and synced sessions slide in, deleted rows close up, folds, sorts, drops and edits glide, menus grow from what opened them, and dialogs rise with their dim. Every undo and redo plays its change backwards
+- Toasts show how long they have left and can be closed with their ×. Undo closes only the toast of the change it undid
+- A saved tab, group or window dropped into Currently open says where it opened, with Undo
+- In the full view, a folded pane keeps a card. Click Currently open's folded rail, or carry a drag onto either folded card, to see it beside the saved session
+
+#### Improvements
+
+- The header Undo reopens what you just closed in Currently open, as ⌘Z does
+- The tour's search step clears its matches, every lit area is ringed, presses the tour can't take say why, and the drag step lets you try dragging both ways, with an arrow for the way not yet tried
+- Setup's steps glide, the tour's dim fades in and out, and the full-view callout grows from ⤢. The tour's ending card links to the story behind Tab Keeper
+- A theme or language pick pops its check in, and a theme pick fades the page to the new colors
+- The full-view fold buttons say "Give … the full width", and the top row sits on one line
+- A drop onto New window lands on the box drawn for it, and the + shows only where letting go makes something
+- Settings › Language in the full view uses setup's wider language cells
+
+#### Fixes
+
+- A device on its own no longer shows "Synced changes from another device" after a mix of saves, undos and redos
+- A reopened group shows up named and colored straight away
+- Dragging a pane's grip no longer lights what it crosses
+- A window taken out at the scrolled end of a list leaves with the rows, never under them
+- Pane folds keep their edges, corners and frame lines whole mid-move
+
+### v.2.5.0
 
 #### Features
 
