@@ -1,4 +1,36 @@
-### v.2.6.0 (Latest)
+### v.2.7.0 (Latest)
+
+#### Features
+
+- One key per view: ⌥⇧C (Alt+Shift+C on Windows and Linux) opens the compact view, and closes it when it is already open; ⌥⇧F opens the full view and goes back. ⌥⇧K no longer opens Tab Keeper, but it can be set again in Chrome's shortcut settings
+- Hold ⌥ (Ctrl on Windows and Linux) when you start dragging a saved or open tab, group or window to copy it instead of moving it. A small + on the card shows it is a copy
+- The sort button sits at the end of the saved search field, and the order you pick holds as you save. Dragging a session to a new spot switches the list to Your order
+- Settings › Shortcuts & gestures: search for a task and see every way to do it
+- Right-click the toolbar icon to open either view, Settings, Help or feedback
+- Edit on the "links copied" message opens the copied text to change and copy again, with Undo and Redo
+
+#### Improvements
+
+- An empty saved list says what to do, with a Save button
+- The welcome cards open on a cover
+- Settings' side menu is one framed panel with headed groups, and the Default view cards are one switch that marks the view you are in
+- Clicking the toolbar icon on the full view does what its own view button does
+- A focused window, tab or group row fills and rings like a session row, and every row presses
+- A right-click on a menu button, or on the save button, opens its menu
+- A session's row shows a pencil while its name is being edited, and the / hint fades while you type in search
+- The export page and its preview scroll with the app's scrollbar
+- The logo's ground is solid mint, and the app's arrows share one pen
+- Translations read more naturally in every language
+
+#### Fixes
+
+- Menus open over messages and over the tour's dim
+- Text in a dialog no longer selects
+- A saved drag into another session says Moved, wherever it lands
+- A button under a resting pointer lights once its dialog lands
+- A saved search with no match keeps the full view's middle column framed
+
+### v.2.6.0
 
 #### Features
 
