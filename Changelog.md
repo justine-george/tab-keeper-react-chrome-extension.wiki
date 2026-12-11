@@ -1,4 +1,16 @@
-### v.2.7.0 (Latest)
+### v.2.7.1 (Latest)
+
+#### Improvements
+
+- The full view's key is now ⌥⇧G (Alt+Shift+G on Windows and Linux). If you used ⌥⇧F, What's new links to Chrome's shortcut settings to set it back
+- Empty on Recently deleted fades the rows out together and closes the list
+
+#### Fixes
+
+- On Windows and Linux, Alt+Shift+M opens the compact view. Chrome keeps Alt+Shift+C for itself there, so the compact view had no key
+- A window carried to just above the New window box scrolls Currently open to its end
+
+### v.2.7.0
 
 #### Features
 
